@@ -9,7 +9,7 @@ This repository contains the full pipeline and configuration files used to run t
 ```
 .
 ├── input_config_pima.py   # Configuration parameters for the PIMA dataset
-├── main.py                    # Main script to run the pipeline
+├── main.py                # Main script to run the pipeline
 └── (other modules/files used by the pipeline)
 ```
 
@@ -22,7 +22,7 @@ In this study, we use one dataset:
 ### **PIMA dataset**
 
 The **PIMA dataset is publicly available for research purposes**:
-[https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database]([https://doi.org/10.5281/zenodo.4647893](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database)
+[https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database)
 
 ---
 
