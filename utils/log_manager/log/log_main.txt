@@ -1,0 +1,325 @@
+[2026-03-02 10:42:24]:  main.py. Environment: phd
+[2026-03-02 10:42:24]:  main.py. Using dataset: pima
+[2026-03-02 10:42:24]:  evaluator.py. check_dataset - START
+[2026-03-02 10:42:25]:  evaluator.py. check_dataset - COMPLETED
+[2026-03-02 10:42:25]:  evaluator.py. check_enhancer - START
+[2026-03-02 10:42:25]:  evaluator.py. check_enhancer - COMPLETED
+[2026-03-02 10:42:32]:  evaluator.py. check_llm - START
+[2026-03-02 10:42:32]:  evaluator.py. check_llm - COMPLETED
+[2026-03-02 10:42:32]:  evaluator.py. check_rag - START
+[2026-03-02 10:42:33]:  evaluator.py. check_rag - COMPLETED
+[2026-03-02 10:42:33]:  evaluator.py. check_retriever - START
+[2026-03-02 10:42:40]:  evaluator.py. check_retriever - COMPLETED
+[2026-03-02 10:42:40]:  evaluator.py. check_corpus - START
+[2026-03-02 10:42:40]:  evaluator.py. check_corpus - COMPLETED
+[2026-03-02 10:42:40]:  evaluator.py. check_model - START
+[2026-03-02 10:42:41]:  evaluator.py. check_model - COMPLETED
+[2026-03-02 10:42:48]:  evaluator.py. check_explainer - START
+[2026-03-02 10:42:48]:  evaluator.py. check_explainer - COMPLETED
+[2026-03-02 10:42:48]:  evaluator.py. check_model_explainer - START
+[2026-03-02 10:42:48]:  evaluator.py. check_model_explainer - COMPLETED
+[2026-03-02 10:42:48]:  evaluator.py. check_top_k - START
+[2026-03-02 10:42:49]:  evaluator.py. check_top_k - COMPLETED
+[2026-03-02 10:42:49]:  evaluator.py. check_metric_exp_ranking - START
+[2026-03-02 10:42:49]:  evaluator.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 10:42:49]:  main.py. compute_evaluation - START
+[2026-03-02 10:42:49]:  checkpoint.py. read_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/medrag_mixtral_True_MedCPT_StatPearls/medrag_cleaned_df.csv
+[2026-03-02 10:42:50]:  checkpoint.py. read_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/random_forest_balanced/lime/lime_df.csv
+[2026-03-02 10:42:50]:  checkpoint.py. save_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_evaluator_df.csv
+[2026-03-02 10:42:50]:  checkpoint.py. save_txt: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/analysis/report/random_forest_balanced_report.txt
+[2026-03-02 10:42:50]:  checkpoint.py. save_txt: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/analysis/report/medrag_balanced_report.txt
+[2026-03-02 10:42:50]:  main.py. compute_evaluation - COMPLETED
+[2026-03-02 10:42:50]:  main.py. compute_breakdown_agreement - START
+[2026-03-02 10:44:59]:  main.py. Environment: phd
+[2026-03-02 10:44:59]:  main.py. Using dataset: pima
+[2026-03-02 10:44:59]:  evaluator.py. check_dataset - START
+[2026-03-02 10:44:59]:  evaluator.py. check_dataset - COMPLETED
+[2026-03-02 10:44:59]:  evaluator.py. check_enhancer - START
+[2026-03-02 10:45:00]:  evaluator.py. check_enhancer - COMPLETED
+[2026-03-02 10:45:04]:  evaluator.py. check_llm - START
+[2026-03-02 10:45:04]:  evaluator.py. check_llm - COMPLETED
+[2026-03-02 10:45:04]:  evaluator.py. check_rag - START
+[2026-03-02 10:45:04]:  evaluator.py. check_rag - COMPLETED
+[2026-03-02 10:45:05]:  evaluator.py. check_retriever - START
+[2026-03-02 10:45:12]:  evaluator.py. check_retriever - COMPLETED
+[2026-03-02 10:45:12]:  evaluator.py. check_corpus - START
+[2026-03-02 10:45:12]:  evaluator.py. check_corpus - COMPLETED
+[2026-03-02 10:45:12]:  evaluator.py. check_model - START
+[2026-03-02 10:45:12]:  evaluator.py. check_model - COMPLETED
+[2026-03-02 10:45:17]:  evaluator.py. check_explainer - START
+[2026-03-02 10:45:18]:  evaluator.py. check_explainer - COMPLETED
+[2026-03-02 10:45:18]:  evaluator.py. check_model_explainer - START
+[2026-03-02 10:45:18]:  evaluator.py. check_model_explainer - COMPLETED
+[2026-03-02 10:45:18]:  evaluator.py. check_top_k - START
+[2026-03-02 10:45:18]:  evaluator.py. check_top_k - COMPLETED
+[2026-03-02 10:45:18]:  evaluator.py. check_metric_exp_ranking - START
+[2026-03-02 10:45:19]:  evaluator.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 10:45:19]:  main.py. compute_breakdown_agreement - START
+[2026-03-02 10:45:19]:  checkpoint.py. read_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_evaluator_df.csv
+[2026-03-02 10:48:10]:  main.py. Environment: phd
+[2026-03-02 10:48:10]:  main.py. Using dataset: pima
+[2026-03-02 10:48:11]:  evaluator.py. check_dataset - START
+[2026-03-02 10:48:11]:  evaluator.py. check_dataset - COMPLETED
+[2026-03-02 10:48:11]:  evaluator.py. check_enhancer - START
+[2026-03-02 10:48:11]:  evaluator.py. check_enhancer - COMPLETED
+[2026-03-02 10:48:18]:  evaluator.py. check_llm - START
+[2026-03-02 10:48:18]:  evaluator.py. check_llm - COMPLETED
+[2026-03-02 10:48:19]:  evaluator.py. check_rag - START
+[2026-03-02 10:48:19]:  evaluator.py. check_rag - COMPLETED
+[2026-03-02 10:48:19]:  evaluator.py. check_retriever - START
+[2026-03-02 10:48:26]:  evaluator.py. check_retriever - COMPLETED
+[2026-03-02 10:48:26]:  evaluator.py. check_corpus - START
+[2026-03-02 10:48:26]:  evaluator.py. check_corpus - COMPLETED
+[2026-03-02 10:48:27]:  evaluator.py. check_model - START
+[2026-03-02 10:48:27]:  evaluator.py. check_model - COMPLETED
+[2026-03-02 10:48:34]:  evaluator.py. check_explainer - START
+[2026-03-02 10:48:34]:  evaluator.py. check_explainer - COMPLETED
+[2026-03-02 10:48:34]:  evaluator.py. check_model_explainer - START
+[2026-03-02 10:48:35]:  evaluator.py. check_model_explainer - COMPLETED
+[2026-03-02 10:48:35]:  evaluator.py. check_top_k - START
+[2026-03-02 10:48:35]:  evaluator.py. check_top_k - COMPLETED
+[2026-03-02 10:48:35]:  evaluator.py. check_metric_exp_ranking - START
+[2026-03-02 10:48:35]:  evaluator.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 10:48:35]:  main.py. compute_breakdown_agreement - START
+[2026-03-02 10:48:36]:  checkpoint.py. read_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_evaluator_df.csv
+[2026-03-02 10:48:36]:  checkpoint.py. save_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_evaluator_df.csv
+[2026-03-02 10:48:36]:  evaluator.py. [Agreement] model=random_forest enhancer=medrag | agree=0.783 | disagree=0.217
+[2026-03-02 10:48:36]:  checkpoint.py. save_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/analysis/agreement/agreement_df.csv
+[2026-03-02 10:48:36]:  evaluator.py. __plot_breakdown_agreement - START
+[2026-03-02 11:46:47]:  main.py. Environment: phd
+[2026-03-02 11:46:48]:  main.py. Using dataset: pima
+[2026-03-02 11:46:48]:  evaluator.py. check_dataset - START
+[2026-03-02 11:46:48]:  evaluator.py. check_dataset - COMPLETED
+[2026-03-02 11:46:48]:  evaluator.py. check_enhancer - START
+[2026-03-02 11:46:49]:  evaluator.py. check_enhancer - COMPLETED
+[2026-03-02 11:46:53]:  evaluator.py. check_llm - START
+[2026-03-02 11:46:53]:  evaluator.py. check_llm - COMPLETED
+[2026-03-02 11:46:53]:  evaluator.py. check_rag - START
+[2026-03-02 11:46:53]:  evaluator.py. check_rag - COMPLETED
+[2026-03-02 11:46:53]:  evaluator.py. check_retriever - START
+[2026-03-02 11:47:01]:  evaluator.py. check_retriever - COMPLETED
+[2026-03-02 11:47:01]:  evaluator.py. check_corpus - START
+[2026-03-02 11:47:01]:  evaluator.py. check_corpus - COMPLETED
+[2026-03-02 11:47:01]:  evaluator.py. check_model - START
+[2026-03-02 11:47:02]:  evaluator.py. check_model - COMPLETED
+[2026-03-02 11:47:06]:  evaluator.py. check_explainer - START
+[2026-03-02 11:47:06]:  evaluator.py. check_explainer - COMPLETED
+[2026-03-02 11:47:06]:  evaluator.py. check_model_explainer - START
+[2026-03-02 11:47:06]:  evaluator.py. check_model_explainer - COMPLETED
+[2026-03-02 11:47:07]:  evaluator.py. check_top_k - START
+[2026-03-02 11:47:07]:  evaluator.py. check_top_k - COMPLETED
+[2026-03-02 11:47:07]:  evaluator.py. check_metric_exp_ranking - START
+[2026-03-02 11:47:07]:  evaluator.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 11:47:07]:  main.py. compute_breakdown_agreement - START
+[2026-03-02 11:47:07]:  checkpoint.py. read_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_evaluator_df.csv
+[2026-03-02 11:47:08]:  checkpoint.py. save_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_evaluator_df.csv
+[2026-03-02 11:47:08]:  evaluator.py. [Agreement] model=random_forest enhancer=medrag | agree=0.783 | disagree=0.217
+[2026-03-02 11:47:08]:  checkpoint.py. read_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/analysis/agreement/agreement_df.csv
+[2026-03-02 11:47:08]:  checkpoint.py. save_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/analysis/agreement/agreement_df.csv
+[2026-03-02 11:47:08]:  evaluator.py. __plot_breakdown_agreement - START
+[2026-03-02 11:47:12]:  evaluator.py. __plot_breakdown_agreement - COMPLETED
+[2026-03-02 11:47:12]:  evaluator.py. __plot_confidence_distribution - START
+[2026-03-02 11:48:18]:  main.py. Environment: phd
+[2026-03-02 11:48:18]:  main.py. Using dataset: pima
+[2026-03-02 11:48:19]:  evaluator.py. check_dataset - START
+[2026-03-02 11:48:19]:  evaluator.py. check_dataset - COMPLETED
+[2026-03-02 11:48:19]:  evaluator.py. check_enhancer - START
+[2026-03-02 11:48:19]:  evaluator.py. check_enhancer - COMPLETED
+[2026-03-02 11:48:26]:  evaluator.py. check_llm - START
+[2026-03-02 11:48:26]:  evaluator.py. check_llm - COMPLETED
+[2026-03-02 11:48:27]:  evaluator.py. check_rag - START
+[2026-03-02 11:48:27]:  evaluator.py. check_rag - COMPLETED
+[2026-03-02 11:48:27]:  evaluator.py. check_retriever - START
+[2026-03-02 11:48:34]:  evaluator.py. check_retriever - COMPLETED
+[2026-03-02 11:48:34]:  evaluator.py. check_corpus - START
+[2026-03-02 11:48:34]:  evaluator.py. check_corpus - COMPLETED
+[2026-03-02 11:48:35]:  evaluator.py. check_model - START
+[2026-03-02 11:48:35]:  evaluator.py. check_model - COMPLETED
+[2026-03-02 11:48:42]:  evaluator.py. check_explainer - START
+[2026-03-02 11:48:42]:  evaluator.py. check_explainer - COMPLETED
+[2026-03-02 11:48:42]:  evaluator.py. check_model_explainer - START
+[2026-03-02 11:48:42]:  evaluator.py. check_model_explainer - COMPLETED
+[2026-03-02 11:48:42]:  evaluator.py. check_top_k - START
+[2026-03-02 11:48:43]:  evaluator.py. check_top_k - COMPLETED
+[2026-03-02 11:48:43]:  evaluator.py. check_metric_exp_ranking - START
+[2026-03-02 11:48:43]:  evaluator.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 11:48:43]:  evaluator.py. Created directory /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/analysis/confidence/
+[2026-03-02 11:48:43]:  main.py. compute_breakdown_agreement - START
+[2026-03-02 11:48:43]:  checkpoint.py. read_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_evaluator_df.csv
+[2026-03-02 11:48:43]:  checkpoint.py. save_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_evaluator_df.csv
+[2026-03-02 11:48:44]:  evaluator.py. [Agreement] model=random_forest enhancer=medrag | agree=0.783 | disagree=0.217
+[2026-03-02 11:48:44]:  checkpoint.py. read_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/analysis/agreement/agreement_df.csv
+[2026-03-02 11:48:44]:  checkpoint.py. save_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/evaluator/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/analysis/agreement/agreement_df.csv
+[2026-03-02 11:48:44]:  evaluator.py. __plot_breakdown_agreement - START
+[2026-03-02 11:48:48]:  evaluator.py. __plot_breakdown_agreement - COMPLETED
+[2026-03-02 11:48:48]:  evaluator.py. __plot_confidence_distribution - START
+[2026-03-02 11:48:54]:  evaluator.py. __plot_confidence_distribution - COMPLETED
+[2026-03-02 11:48:54]:  main.py. compute_breakdown_agreement - COMPLETED
+[2026-03-02 11:48:54]:  selector.py. check_dataset - START
+[2026-03-02 11:48:54]:  selector.py. check_dataset - COMPLETED
+[2026-03-02 11:48:54]:  selector.py. check_enhancer - START
+[2026-03-02 11:48:55]:  selector.py. check_enhancer - COMPLETED
+[2026-03-02 11:48:55]:  selector.py. check_llm - START
+[2026-03-02 11:48:55]:  selector.py. check_llm - COMPLETED
+[2026-03-02 11:48:55]:  selector.py. check_rag - START
+[2026-03-02 11:48:55]:  selector.py. check_rag - COMPLETED
+[2026-03-02 11:48:55]:  selector.py. check_retriever - START
+[2026-03-02 11:48:55]:  selector.py. check_retriever - COMPLETED
+[2026-03-02 11:48:56]:  selector.py. check_corpus - START
+[2026-03-02 11:48:56]:  selector.py. check_corpus - COMPLETED
+[2026-03-02 11:48:56]:  selector.py. check_model - START
+[2026-03-02 11:48:56]:  selector.py. check_model - COMPLETED
+[2026-03-02 11:48:56]:  selector.py. check_explainer - START
+[2026-03-02 11:48:56]:  selector.py. check_explainer - COMPLETED
+[2026-03-02 11:48:57]:  selector.py. check_model_explainer - START
+[2026-03-02 11:48:57]:  selector.py. check_model_explainer - COMPLETED
+[2026-03-02 11:48:57]:  selector.py. check_selector_name - START
+[2026-03-02 11:48:57]:  selector.py. check_selector_name - COMPLETED
+[2026-03-02 11:48:57]:  selector.py. check_top_k - START
+[2026-03-02 11:48:58]:  selector.py. check_top_k - COMPLETED
+[2026-03-02 11:48:58]:  selector.py. check_metric_exp_ranking - START
+[2026-03-02 11:48:58]:  selector.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 11:49:50]:  main.py. Environment: phd
+[2026-03-02 11:49:51]:  main.py. Using dataset: pima
+[2026-03-02 11:49:51]:  selector.py. check_dataset - START
+[2026-03-02 11:49:51]:  selector.py. check_dataset - COMPLETED
+[2026-03-02 11:49:51]:  selector.py. check_enhancer - START
+[2026-03-02 11:49:51]:  selector.py. check_enhancer - COMPLETED
+[2026-03-02 11:49:56]:  selector.py. check_llm - START
+[2026-03-02 11:49:57]:  selector.py. check_llm - COMPLETED
+[2026-03-02 11:49:57]:  selector.py. check_rag - START
+[2026-03-02 11:49:57]:  selector.py. check_rag - COMPLETED
+[2026-03-02 11:49:57]:  selector.py. check_retriever - START
+[2026-03-02 11:50:04]:  selector.py. check_retriever - COMPLETED
+[2026-03-02 11:50:05]:  selector.py. check_corpus - START
+[2026-03-02 11:50:05]:  selector.py. check_corpus - COMPLETED
+[2026-03-02 11:50:05]:  selector.py. check_model - START
+[2026-03-02 11:50:05]:  selector.py. check_model - COMPLETED
+[2026-03-02 11:50:12]:  selector.py. check_explainer - START
+[2026-03-02 11:50:12]:  selector.py. check_explainer - COMPLETED
+[2026-03-02 11:50:12]:  selector.py. check_model_explainer - START
+[2026-03-02 11:50:13]:  selector.py. check_model_explainer - COMPLETED
+[2026-03-02 11:50:13]:  selector.py. check_selector_name - START
+[2026-03-02 11:50:13]:  selector.py. check_selector_name - COMPLETED
+[2026-03-02 11:50:13]:  selector.py. check_top_k - START
+[2026-03-02 11:50:13]:  selector.py. check_top_k - COMPLETED
+[2026-03-02 11:50:13]:  selector.py. check_metric_exp_ranking - START
+[2026-03-02 11:50:14]:  selector.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 11:50:14]:  main.py. apply_selector - START
+[2026-03-02 11:53:48]:  main.py. Environment: phd
+[2026-03-02 11:53:48]:  main.py. Using dataset: pima
+[2026-03-02 11:53:48]:  selector.py. check_dataset - START
+[2026-03-02 11:53:49]:  selector.py. check_dataset - COMPLETED
+[2026-03-02 11:53:49]:  selector.py. check_enhancer - START
+[2026-03-02 11:53:49]:  selector.py. check_enhancer - COMPLETED
+[2026-03-02 11:53:56]:  selector.py. check_llm - START
+[2026-03-02 11:53:56]:  selector.py. check_llm - COMPLETED
+[2026-03-02 11:53:56]:  selector.py. check_rag - START
+[2026-03-02 11:53:57]:  selector.py. check_rag - COMPLETED
+[2026-03-02 11:53:57]:  selector.py. check_retriever - START
+[2026-03-02 11:54:04]:  selector.py. check_retriever - COMPLETED
+[2026-03-02 11:54:04]:  selector.py. check_corpus - START
+[2026-03-02 11:54:04]:  selector.py. check_corpus - COMPLETED
+[2026-03-02 11:54:04]:  selector.py. check_model - START
+[2026-03-02 11:54:05]:  selector.py. check_model - COMPLETED
+[2026-03-02 11:54:12]:  selector.py. check_explainer - START
+[2026-03-02 11:54:12]:  selector.py. check_explainer - COMPLETED
+[2026-03-02 11:54:12]:  selector.py. check_model_explainer - START
+[2026-03-02 11:54:12]:  selector.py. check_model_explainer - COMPLETED
+[2026-03-02 11:54:12]:  selector.py. check_selector_name - START
+[2026-03-02 11:54:13]:  selector.py. check_selector_name - COMPLETED
+[2026-03-02 11:54:13]:  selector.py. check_top_k - START
+[2026-03-02 11:54:13]:  selector.py. check_top_k - COMPLETED
+[2026-03-02 11:54:13]:  selector.py. check_metric_exp_ranking - START
+[2026-03-02 11:54:13]:  selector.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 11:54:13]:  main.py. apply_selector - START
+[2026-03-02 11:56:03]:  main.py. Environment: phd
+[2026-03-02 11:56:03]:  main.py. Using dataset: pima
+[2026-03-02 11:56:03]:  selector.py. check_dataset - START
+[2026-03-02 11:56:04]:  selector.py. check_dataset - COMPLETED
+[2026-03-02 11:56:04]:  selector.py. check_enhancer - START
+[2026-03-02 11:56:04]:  selector.py. check_enhancer - COMPLETED
+[2026-03-02 11:56:11]:  selector.py. check_llm - START
+[2026-03-02 11:56:11]:  selector.py. check_llm - COMPLETED
+[2026-03-02 11:56:12]:  selector.py. check_rag - START
+[2026-03-02 11:56:12]:  selector.py. check_rag - COMPLETED
+[2026-03-02 11:56:12]:  selector.py. check_retriever - START
+[2026-03-02 11:56:16]:  selector.py. check_retriever - COMPLETED
+[2026-03-02 11:56:16]:  selector.py. check_corpus - START
+[2026-03-02 11:56:17]:  selector.py. check_corpus - COMPLETED
+[2026-03-02 11:56:17]:  selector.py. check_model - START
+[2026-03-02 11:56:17]:  selector.py. check_model - COMPLETED
+[2026-03-02 11:56:21]:  selector.py. check_explainer - START
+[2026-03-02 11:56:22]:  selector.py. check_explainer - COMPLETED
+[2026-03-02 11:56:22]:  selector.py. check_model_explainer - START
+[2026-03-02 11:56:22]:  selector.py. check_model_explainer - COMPLETED
+[2026-03-02 11:56:22]:  selector.py. check_selector_name - START
+[2026-03-02 11:56:22]:  selector.py. check_selector_name - COMPLETED
+[2026-03-02 11:56:22]:  selector.py. check_top_k - START
+[2026-03-02 11:56:22]:  selector.py. check_top_k - COMPLETED
+[2026-03-02 11:56:23]:  selector.py. check_metric_exp_ranking - START
+[2026-03-02 11:56:23]:  selector.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 11:56:23]:  selector.py. DENTRO EVALUATOR DIRECTORIES
+[2026-03-02 11:56:23]:  selector.py. DENTRO SELECTOR DIRECTORIES
+[2026-03-02 11:56:23]:  selector.py. Created directory /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/selector/../results/pima/selector/
+[2026-03-02 11:56:23]:  selector.py. Created directory /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/selector/../results/pima/selector/medrag_mixtral_True_MedCPT_StatPearls/
+[2026-03-02 11:56:23]:  selector.py. Created directory /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/selector/../results/pima/selector/medrag_mixtral_True_MedCPT_StatPearls/csv/
+[2026-03-02 11:56:24]:  main.py. apply_selector - START
+[2026-03-02 11:57:38]:  main.py. Environment: phd
+[2026-03-02 11:57:38]:  main.py. Using dataset: pima
+[2026-03-02 11:57:38]:  selector.py. check_dataset - START
+[2026-03-02 11:57:38]:  selector.py. check_dataset - COMPLETED
+[2026-03-02 11:57:39]:  selector.py. check_enhancer - START
+[2026-03-02 11:57:39]:  selector.py. check_enhancer - COMPLETED
+[2026-03-02 11:57:46]:  selector.py. check_llm - START
+[2026-03-02 11:57:46]:  selector.py. check_llm - COMPLETED
+[2026-03-02 11:57:46]:  selector.py. check_rag - START
+[2026-03-02 11:57:46]:  selector.py. check_rag - COMPLETED
+[2026-03-02 11:57:46]:  selector.py. check_retriever - START
+[2026-03-02 11:57:54]:  selector.py. check_retriever - COMPLETED
+[2026-03-02 11:57:54]:  selector.py. check_corpus - START
+[2026-03-02 11:57:54]:  selector.py. check_corpus - COMPLETED
+[2026-03-02 11:57:54]:  selector.py. check_model - START
+[2026-03-02 11:57:54]:  selector.py. check_model - COMPLETED
+[2026-03-02 11:57:59]:  selector.py. check_explainer - START
+[2026-03-02 11:58:00]:  selector.py. check_explainer - COMPLETED
+[2026-03-02 11:58:00]:  selector.py. check_model_explainer - START
+[2026-03-02 11:58:00]:  selector.py. check_model_explainer - COMPLETED
+[2026-03-02 11:58:00]:  selector.py. check_selector_name - START
+[2026-03-02 11:58:00]:  selector.py. check_selector_name - COMPLETED
+[2026-03-02 11:58:00]:  selector.py. check_top_k - START
+[2026-03-02 11:58:01]:  selector.py. check_top_k - COMPLETED
+[2026-03-02 11:58:01]:  selector.py. check_metric_exp_ranking - START
+[2026-03-02 11:58:01]:  selector.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 11:58:01]:  main.py. apply_selector - START
+[2026-03-02 11:58:01]:  checkpoint.py. read_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/selector/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_evaluator_df.csv
+[2026-03-02 12:14:52]:  main.py. Environment: phd
+[2026-03-02 12:14:52]:  main.py. Using dataset: pima
+[2026-03-02 12:14:52]:  selector.py. check_dataset - START
+[2026-03-02 12:14:52]:  selector.py. check_dataset - COMPLETED
+[2026-03-02 12:14:52]:  selector.py. check_enhancer - START
+[2026-03-02 12:14:53]:  selector.py. check_enhancer - COMPLETED
+[2026-03-02 12:15:00]:  selector.py. check_llm - START
+[2026-03-02 12:15:00]:  selector.py. check_llm - COMPLETED
+[2026-03-02 12:15:00]:  selector.py. check_rag - START
+[2026-03-02 12:15:00]:  selector.py. check_rag - COMPLETED
+[2026-03-02 12:15:00]:  selector.py. check_retriever - START
+[2026-03-02 12:15:08]:  selector.py. check_retriever - COMPLETED
+[2026-03-02 12:15:08]:  selector.py. check_corpus - START
+[2026-03-02 12:15:08]:  selector.py. check_corpus - COMPLETED
+[2026-03-02 12:15:08]:  selector.py. check_model - START
+[2026-03-02 12:15:08]:  selector.py. check_model - COMPLETED
+[2026-03-02 12:15:13]:  selector.py. check_explainer - START
+[2026-03-02 12:15:14]:  selector.py. check_explainer - COMPLETED
+[2026-03-02 12:15:14]:  selector.py. check_model_explainer - START
+[2026-03-02 12:15:14]:  selector.py. check_model_explainer - COMPLETED
+[2026-03-02 12:15:14]:  selector.py. check_selector_name - START
+[2026-03-02 12:15:14]:  selector.py. check_selector_name - COMPLETED
+[2026-03-02 12:15:14]:  selector.py. check_top_k - START
+[2026-03-02 12:15:15]:  selector.py. check_top_k - COMPLETED
+[2026-03-02 12:15:15]:  selector.py. check_metric_exp_ranking - START
+[2026-03-02 12:15:15]:  selector.py. check_metric_exp_ranking - COMPLETED
+[2026-03-02 12:15:15]:  main.py. apply_selector - START
+[2026-03-02 12:15:16]:  checkpoint.py. read_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/selector/../results/pima/evaluator/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_evaluator_df.csv
+[2026-03-02 12:15:16]:  checkpoint.py. save_dataframe: /Users/lorenzomannocci/GithubRepo/repoPHD/XAI_enhancement-V1/selector/../results/pima/selector/medrag_mixtral_True_MedCPT_StatPearls/csv/random_forest_lime_rbo_3_simple_selector_df.csv
+[2026-03-02 12:15:16]:  main.py. apply_selector - COMPLETED
